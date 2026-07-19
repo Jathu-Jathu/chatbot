@@ -9,6 +9,7 @@ A full-stack AI chatbot application built with React, Python Flask, and MySQL th
 - 🌶️ Flask
 - 🔗 Flask-CORS
 - 🗄️ MySQL
+- 🎨 CSS
 
 ## ✨ Features
 
